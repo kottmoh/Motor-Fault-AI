@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "Saved-artifact integrity; synthetic benchmark only",
+  "motor_ids": 80,
+  "windows": 3200,
+  "features": 56,
+  "selected_model": "Random forest",
+  "confidence_threshold": 0.625,
+  "splits": {
+    "test": {
+      "windows_checked": 600,
+      "accuracy": 0.8816666666666667,
+      "macro_f1": 0.884431716308782,
+      "accepted": 446,
+      "coverage": 0.7433333333333333,
+      "accepted_accuracy": 0.9663677130044843
+    },
+    "shifted_test": {
+      "windows_checked": 600,
+      "accuracy": 0.79,
+      "macro_f1": 0.7997965157635297,
+      "accepted": 295,
+      "coverage": 0.49166666666666664,
+      "accepted_accuracy": 0.9864406779661017
+    }
+  }
+}

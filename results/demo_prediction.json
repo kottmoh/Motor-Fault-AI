@@ -1,0 +1,17 @@
+{
+  "prediction": "ABSTAIN",
+  "top_class": "Outer-race fault",
+  "confidence": 0.579537037037037,
+  "confidence_threshold": 0.625,
+  "probabilities": {
+    "Healthy": 0.17342592592592593,
+    "Imbalance": 0.17518518518518517,
+    "Misalignment": 0.01990740740740741,
+    "Outer-race fault": 0.579537037037037,
+    "Inner-race fault": 0.05194444444444443
+  },
+  "warning": "Trained and evaluated on synthetic vibration only; not a validated field diagnostic.",
+  "demo_true_condition": "Outer-race fault",
+  "simulated_shaft_hz": 42.74263318619438,
+  "simulated_severity": 0.26995589788594104
+}
